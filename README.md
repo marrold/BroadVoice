@@ -30,7 +30,14 @@ in separate commits and tagged separately.
 
 ## Original archives
 
-The original zips are attached to the GitHub Release for `v1.2-stock`. Their
+The original zips are attached to the
+[`v1.2-stock` release](https://github.com/marrold/BroadVoice/releases/tag/v1.2-stock):
+
+- BV32: https://github.com/marrold/BroadVoice/releases/download/v1.2-stock/BroadVoice32OpenSource.v1.2.zip
+- BV16: https://github.com/marrold/BroadVoice/releases/download/v1.2-stock/BroadVoice16OpenSource.v1.2.zip
+
+These URLs are stable and the zips are byte-identical to Broadcom's. Prefer
+them (and verify the checksums) over GitHub's auto-generated source archives.
 SHA-256 checksums:
 
 ```
