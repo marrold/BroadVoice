@@ -1,0 +1,2 @@
+# Keep vendor files byte-for-byte: no EOL or other conversion
+* -text

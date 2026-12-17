@@ -1,0 +1,16 @@
+BroadVoice(R)16 and BroadVoice(R)32 reference source code, version 1.2
+Copyright 2000-2012 Broadcom Corporation
+
+Provided under the GNU Lesser General Public License, version 2.1, as stated
+in the headers of the source files and the accompanying .doc files. The full
+licence text is in COPYING. Broadcom's original licence URL
+(http://www.broadcom.com/licenses/LGPLv2.1.php) is no longer available.
+
+Portions are Copyright (c) 1994, P. Kabal, Telecommunications & Signal
+Processing Lab, McGill University, provided "as is" under the notice contained
+in the individual source files.
+
+BroadVoice is a registered trademark of Broadcom Corporation. This repository
+is an unofficial mirror, created because the original download location
+disappeared. The BroadVoice16/ and BroadVoice32/ directories are unmodified
+extractions of Broadcom's distribution zips.
